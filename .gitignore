@@ -18,3 +18,4 @@ uploads/
 exports/
 churn_predictions.*
 excluded_rows.csv
+*~

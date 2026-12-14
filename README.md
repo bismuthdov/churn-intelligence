@@ -239,3 +239,7 @@ AI assistance was used throughout the project for analysis support, coding, appl
 **Dov Bismuth** — B.Sc. Data Science student, Tel Aviv University.
 
 [LinkedIn](https://www.linkedin.com/in/dov-bismuth) · [GitHub](https://github.com/bismuthdov)
+
+## Live Demo
+
+[Launch Churn Intelligence](https://churn-intelligence-bismuth.streamlit.app/)
