@@ -1,0 +1,38 @@
+{
+    "model_name": "Random Forest",
+    "decision_threshold": 0.25000000000000006,
+    "number_of_features": 19,
+    "required_features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "target_classes": {
+        "0": "No Churn",
+        "1": "Churn"
+    },
+    "versions": {
+        "python": "3.13.18",
+        "scikit-learn": "1.6.1",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "shap": "0.54.1",
+        "joblib": "1.6.0"
+    }
+}
